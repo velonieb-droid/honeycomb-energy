@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Honeycomb Energy Corp. — Solar PV, Electrical Works & Facility Maintenance</title>
+<meta name="description" content="Honeycomb Energy Corp. designs, installs, and maintains solar PV, electrical, mechanical, and structural systems for homes, businesses, and industrial facilities. Get a free energy audit and cut your power bill by up to 70%.">
+<link rel="canonical" href="https://honeycombenergy.github.io/">
+<link rel="icon" type="image/png" href="logo-mark.png">
+
+<!-- Open Graph / Twitter -->
+<meta property="og:title" content="Honeycomb Energy Corp. — Cut Your Power Bill by up to 70%">
+<meta property="og:description" content="Solar PV, electrical construction, and facility O&M — engineered, installed, and maintained by one team.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Honeycomb Energy Corp.">
+<meta name="twitter:description" content="Solar PV, electrical construction, and facility O&M — one team, one contract.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Preload LCP image -->
+<link rel="preload" as="image" href="logo.png">
+
+<!-- Structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Honeycomb Energy Corp.",
+  "description": "Engineering, design, supply, installation, and construction services for structural, electrical, mechanical, and electronic systems, including renewable energy solar photovoltaic (PV) systems, plus facility operations and maintenance.",
+  "logo": "logo.png",
+  "areaServed": "Philippines",
+  "knowsAbout": ["Solar PV installation","Energy audit","Electrical construction","Facility operations and maintenance","Energy management"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"How much can solar actually save me?","acceptedAnswer":{"@type":"Answer","text":"Most properly sized grid-tied systems offset 50–70% of a monthly electric bill. Your exact savings depend on roof space, daytime consumption, and your utility rate — the free energy audit gives you a precise number before you spend anything."}},
+    {"@type":"Question","name":"Do you handle permits and utility applications?","acceptedAnswer":{"@type":"Answer","text":"Yes. We process electrical permits, distribution utility net-metering applications, and required sign-offs as part of every installation."}},
+    {"@type":"Question","name":"What happens after installation?","acceptedAnswer":{"@type":"Answer","text":"We stay. Honeycomb offers operations and maintenance contracts covering preventive maintenance, repairs, system upgrades, and performance monitoring — for our installs and for systems built by others."}},
+    {"@type":"Question","name":"Do you only do solar?","acceptedAnswer":{"@type":"Answer","text":"No. We are a full engineering firm: electrical, mechanical, structural, and electronic systems — design, construction, and maintenance for residential, commercial, and industrial clients."}},
+    {"@type":"Question","name":"How long does an installation take?","acceptedAnswer":{"@type":"Answer","text":"Residential systems are typically installed in 2–4 days once permits are approved. Commercial and industrial timelines depend on scope and are fixed in your proposal."}},
+    {"@type":"Question","name":"Is the energy audit really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The site assessment and savings estimate are free with no obligation. You only pay if you decide to move forward with a proposal."}}
+  ]
+}
+</script>
+
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --charcoal:#33363A;
+  --charcoal-deep:#2A2D30;
+  --honey:#FFB400;
+  --amber:#E89B00;
+  --paper:#FAFAF7;
+  --cloud:#ECECEA;
+  --slate:#5C6065;
+  --white:#FFFFFF;
+  --display:'Montserrat',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(42,45,48,.12);
+  --maxw:1140px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--charcoal);background:var(--paper);line-height:1.6;font-size:1rem}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--display);line-height:1.15;letter-spacing:-.01em}
+h1{font-weight:900;font-size:clamp(2.1rem,5.6vw,3.6rem)}
+h2{font-weight:800;font-size:clamp(1.55rem,3.6vw,2.4rem)}
+h3{font-weight:800;font-size:1.15rem}
+p{max-width:62ch}
+a{color:inherit}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+@media(min-width:768px){section{padding:96px 0}}
+
+/* eyebrow with hex bullet — signature device */
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--display);font-weight:800;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin-bottom:.9rem}
+.eyebrow::before{content:"";width:11px;height:12px;background:var(--honey);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+
+/* skip link */
+.skip{position:absolute;left:-9999px;top:0;background:var(--honey);color:var(--charcoal);padding:10px 16px;font-weight:700;z-index:1000;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* focus states */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--honey);outline-offset:2px}
+
+/* ============ BUTTONS ============ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font-family:var(--display);font-weight:800;font-size:.95rem;text-decoration:none;border:none;cursor:pointer;border-radius:10px;padding:15px 26px;min-height:48px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:var(--honey);color:var(--charcoal-deep);box-shadow:0 6px 18px rgba(255,180,0,.35)}
+.btn-primary:hover{background:var(--amber);transform:translateY(-2px);box-shadow:0 10px 24px rgba(232,155,0,.4)}
+.btn-ghost{background:transparent;color:var(--white);border:2px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{border-color:var(--honey);color:var(--honey)}
+.btn-ghost-dark{background:transparent;color:var(--charcoal);border:2px solid var(--charcoal)}
+.btn-ghost-dark:hover{border-color:var(--amber);color:var(--amber)}
+
+/* ============ HEADER ============ */
+header{position:sticky;top:0;z-index:500;background:var(--charcoal);transition:box-shadow .25s ease,padding .25s ease}
+header.scrolled{box-shadow:0 4px 18px rgba(0,0,0,.35)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;max-width:var(--maxw);margin:0 auto;transition:padding .25s ease}
+header.scrolled .nav-wrap{padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:.65rem;text-decoration:none}
+.brand img{width:42px;height:33px;transition:width .25s ease,height .25s ease}
+header.scrolled .brand img{width:34px;height:26px}
+.brand-name{font-family:var(--display);font-weight:900;font-size:1.02rem;letter-spacing:.02em;line-height:1.05}
+.brand-name .w{color:var(--white)}
+.brand-name .y{color:var(--honey)}
+nav ul{display:flex;gap:1.6rem;list-style:none;align-items:center}
+nav a{color:var(--cloud);text-decoration:none;font-weight:600;font-size:.93rem;padding:8px 2px;transition:color .18s}
+nav a:hover{color:var(--honey)}
+.nav-cta{display:none}
+@media(min-width:900px){.nav-cta{display:inline-flex;padding:11px 20px;min-height:44px}}
+.hamburger{display:flex;flex-direction:column;justify-content:center;gap:5px;width:48px;height:48px;background:none;border:none;cursor:pointer;align-items:center}
+.hamburger span{width:24px;height:3px;background:var(--white);border-radius:2px;transition:transform .25s,opacity .25s}
+.hamburger[aria-expanded="true"] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.hamburger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.hamburger[aria-expanded="true"] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+@media(min-width:900px){.hamburger{display:none}}
+#mainnav{display:none}
+#mainnav.open{display:block;position:absolute;top:100%;left:0;right:0;background:var(--charcoal-deep);padding:10px 20px 22px;box-shadow:0 14px 24px rgba(0,0,0,.4)}
+#mainnav.open ul{flex-direction:column;align-items:stretch;gap:.2rem}
+#mainnav.open a{display:block;padding:13px 6px;font-size:1.05rem;border-bottom:1px solid rgba(255,255,255,.08)}
+@media(min-width:900px){#mainnav{display:block;position:static}#mainnav ul{flex-direction:row}}
+
+/* ============ HERO ============ */
+.hero{background:var(--charcoal);color:var(--white);position:relative;overflow:hidden;padding:64px 0 72px}
+/* honeycomb pattern */
+.hero::before{content:"";position:absolute;inset:0;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100' viewBox='0 0 56 100'%3E%3Cpath d='M28 0L56 16.6v33.2L28 66.4 0 49.8V16.6z M28 66.4L56 83v33.2L28 132.8 0 116.2V83z' fill='none' stroke='%23FFB400' stroke-width='2'/%3E%3C/svg%3E");background-size:56px 100px;pointer-events:none}
+.hero-grid{position:relative;display:grid;gap:2.6rem;align-items:center}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.15fr .85fr}}
+.hero h1 .hl{color:var(--honey)}
+.hero .sub{color:var(--cloud);font-size:clamp(1.02rem,2vw,1.2rem);margin:1.1rem 0 1.8rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:2rem}
+.trust{display:flex;flex-wrap:wrap;gap:1rem 2rem;border-top:1px solid rgba(255,255,255,.14);padding-top:1.4rem}
+.trust div{display:flex;align-items:center;gap:.55rem;font-size:.9rem;color:var(--cloud);font-weight:500}
+.trust svg{flex:none}
+.hero-visual{position:relative;display:flex;justify-content:center}
+.hex-card{background:linear-gradient(160deg,var(--charcoal-deep),#3d4045);border:1px solid rgba(255,180,0,.25);border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.hex-card img{width:min(300px,64vw);height:auto;margin:0 auto}
+
+/* ============ PROBLEM ============ */
+.problem{background:var(--paper)}
+.pain-grid{display:grid;gap:1.1rem;margin-top:2rem}
+@media(min-width:768px){.pain-grid{grid-template-columns:repeat(3,1fr)}}
+.pain{background:var(--white);border:1px solid var(--cloud);border-left:5px solid var(--honey);border-radius:var(--radius);padding:1.4rem 1.4rem 1.5rem}
+.pain h3{margin-bottom:.5rem;font-size:1.05rem}
+.pain p{font-size:.95rem;color:var(--slate)}
+
+/* ============ SERVICES ============ */
+.services{background:var(--charcoal);color:var(--white)}
+.services .eyebrow{color:var(--honey)}
+.svc-grid{display:grid;gap:1.2rem;margin-top:2.2rem}
+@media(min-width:768px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+.svc{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:1.7rem;transition:border-color .2s,transform .2s}
+.svc:hover{border-color:var(--honey);transform:translateY(-3px)}
+.svc .icon{width:52px;height:58px;display:flex;align-items:center;justify-content:center;background:var(--honey);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);margin-bottom:1.1rem}
+.svc h3{margin-bottom:.5rem;color:var(--white)}
+.svc p{color:#c9cccf;font-size:.96rem}
+.svc .outcome{display:block;margin-top:.8rem;font-weight:700;color:var(--honey);font-size:.92rem}
+
+/* ============ CALCULATOR ============ */
+.calc{background:var(--paper)}
+.calc-card{background:var(--white);border:1px solid var(--cloud);border-radius:20px;box-shadow:var(--shadow);padding:clamp(1.5rem,4vw,2.6rem);margin-top:2.2rem;display:grid;gap:2rem}
+@media(min-width:860px){.calc-card{grid-template-columns:1fr 1fr}}
+.calc label{font-weight:700;font-size:.95rem;display:block;margin-bottom:.6rem}
+.calc input[type=range]{width:100%;accent-color:var(--amber);height:44px}
+.bill-readout{font-family:var(--display);font-weight:900;font-size:2rem;color:var(--charcoal);margin-bottom:.4rem}
+.calc-note{font-size:.85rem;color:var(--slate);margin-top:1rem}
+.results{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.res{background:var(--paper);border:1px solid var(--cloud);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.res .num{font-family:var(--display);font-weight:900;font-size:clamp(1.25rem,2.6vw,1.7rem);color:var(--amber)}
+.res .lbl{font-size:.8rem;color:var(--slate);font-weight:600;margin-top:.25rem}
+.res.big{grid-column:1/-1;background:var(--charcoal);border-color:var(--charcoal)}
+.res.big .num{color:var(--honey);font-size:clamp(1.7rem,3.4vw,2.3rem)}
+.res.big .lbl{color:var(--cloud)}
+.calc-cta{margin-top:1.4rem;text-align:center;grid-column:1/-1}
+
+/* ============ PROCESS ============ */
+.process{background:var(--white)}
+.steps{display:grid;gap:1.2rem;margin-top:2.2rem;counter-reset:step}
+@media(min-width:768px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:var(--paper);border:1px solid var(--cloud);border-radius:var(--radius);padding:1.5rem 1.3rem;position:relative}
+.step::before{counter-increment:step;content:counter(step,decimal-leading-zero);font-family:var(--display);font-weight:900;font-size:.9rem;color:var(--charcoal-deep);background:var(--honey);width:40px;height:46px;display:flex;align-items:center;justify-content:center;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);margin-bottom:1rem}
+.step h3{font-size:1rem;margin-bottom:.45rem}
+.step p{font-size:.92rem;color:var(--slate)}
+
+/* ============ TESTIMONIALS ============ */
+.social{background:var(--paper)}
+.t-grid{display:grid;gap:1.2rem;margin-top:2.2rem}
+@media(min-width:860px){.t-grid{grid-template-columns:repeat(3,1fr)}}
+.t{background:var(--white);border:1px solid var(--cloud);border-radius:var(--radius);padding:1.6rem;display:flex;flex-direction:column;gap:1rem}
+.t .stat{font-family:var(--display);font-weight:900;font-size:1.5rem;color:var(--amber)}
+.t blockquote{font-size:.97rem;color:var(--charcoal);flex:1}
+.t .who{display:flex;align-items:center;gap:.8rem}
+.t .avatar{width:46px;height:46px;border-radius:50%;background:var(--charcoal);color:var(--honey);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:900;flex:none}
+.t .who b{display:block;font-size:.92rem}
+.t .who span{font-size:.82rem;color:var(--slate)}
+
+/* ============ FAQ ============ */
+.faq{background:var(--white)}
+.faq-list{margin-top:2rem;max-width:820px}
+.faq-item{border:1px solid var(--cloud);border-radius:12px;margin-bottom:.8rem;background:var(--paper);overflow:hidden}
+.faq-q{width:100%;background:none;border:none;text-align:left;font-family:var(--display);font-weight:800;font-size:1rem;padding:1.15rem 1.3rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--charcoal);min-height:48px}
+.faq-q svg{flex:none;transition:transform .25s}
+.faq-item.open .faq-q svg{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.3rem 1.2rem;color:var(--slate);font-size:.96rem}
+
+/* ============ FINAL CTA ============ */
+.final{background:var(--charcoal);color:var(--white);position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;inset:0;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100' viewBox='0 0 56 100'%3E%3Cpath d='M28 0L56 16.6v33.2L28 66.4 0 49.8V16.6z' fill='none' stroke='%23FFB400' stroke-width='2'/%3E%3C/svg%3E");background-size:56px 100px;pointer-events:none}
+.final-grid{position:relative;display:grid;gap:2.5rem}
+@media(min-width:900px){.final-grid{grid-template-columns:1fr 1fr}}
+.final .sub{color:var(--cloud);margin-top:1rem}
+.contact-list{list-style:none;margin-top:1.8rem;display:grid;gap:.9rem}
+.contact-list li{display:flex;gap:.7rem;align-items:center;color:var(--cloud);font-size:.95rem}
+.form-card{background:var(--white);border-radius:18px;padding:clamp(1.4rem,3.5vw,2.2rem);color:var(--charcoal);box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.form-card h3{margin-bottom:1.2rem}
+.field{margin-bottom:1rem}
+.field label{display:block;font-weight:600;font-size:.88rem;margin-bottom:.35rem}
+.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1.5px solid var(--cloud);border-radius:9px;font-family:var(--body);font-size:.97rem;background:var(--paper);min-height:48px}
+.field textarea{min-height:96px;resize:vertical}
+.form-msg{display:none;background:#e8f6ec;border:1px solid #b9e2c5;color:#1f6b38;border-radius:9px;padding:.9rem 1rem;font-size:.92rem;margin-top:1rem}
+.form-msg.show{display:block}
+
+/* ============ FOOTER ============ */
+footer{background:var(--charcoal-deep);color:#a9adb2;padding:52px 0 32px;font-size:.9rem}
+.foot-grid{display:grid;gap:2rem}
+@media(min-width:768px){.foot-grid{grid-template-columns:2fr 1fr 1fr}}
+footer .brand-name{font-size:1rem}
+footer h4{color:var(--white);font-family:var(--display);font-weight:800;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.9rem}
+footer ul{list-style:none;display:grid;gap:.55rem}
+footer a{color:#a9adb2;text-decoration:none}
+footer a:hover{color:var(--honey)}
+.legal{border-top:1px solid rgba(255,255,255,.08);margin-top:2.4rem;padding-top:1.4rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;font-size:.82rem}
+
+/* ============ REVEALS ============ */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .btn,.svc,.faq-q svg{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ================= HEADER ================= -->
+<header id="top">
+  <div class="nav-wrap">
+    <a class="brand" href="#top" aria-label="Honeycomb Energy Corp. home">
+      <img src="logo-mark.png" alt="" width="42" height="33">
+      <span class="brand-name"><span class="w">HONEYCOMB</span> <span class="y">ENERGY</span></span>
+    </a>
+    <nav id="mainnav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#savings">Savings</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="#contact">Get my free energy audit</a>
+    <button class="hamburger" aria-expanded="false" aria-controls="mainnav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="container hero-grid">
+    <div>
+      <h1 id="hero-h">Cut your electric bill by up to <span class="hl">70%</span> with solar.</h1>
+      <p class="sub">One engineering team designs, builds, and maintains your solar PV and electrical systems — no juggling contractors.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#contact">Get my free energy audit</a>
+        <a class="btn btn-ghost" href="#savings">See how much I can save</a>
+      </div>
+      <div class="trust">
+        <div>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.5 6.9L12 17.4 5.7 20.9l1.5-6.9L2 9.3l7-.8z" fill="#FFB400"/></svg>
+          Residential · Commercial · Industrial
+        </div>
+        <div>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" fill="#FFB400"/></svg>
+          Licensed electrical engineers
+        </div>
+        <div>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10V6z" fill="#FFB400"/></svg>
+          Long-term O&amp;M contracts
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hex-card">
+        <img src="logo.png" alt="Honeycomb Energy Corp. logo — a bee formed from hexagons with a lightning bolt body" width="300" height="352" fetchpriority="high">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROBLEM ================= -->
+<section class="problem" aria-labelledby="problem-h">
+  <div class="container">
+    <span class="eyebrow">The problem</span>
+    <h2 id="problem-h" class="reveal">Your power bill keeps climbing. Your systems keep aging.</h2>
+    <div class="pain-grid">
+      <div class="pain reveal">
+        <h3>Bills that never stop rising</h3>
+        <p>Utility rates go one direction. Every year you wait, you pay thousands more for the same electricity.</p>
+      </div>
+      <div class="pain reveal">
+        <h3>Too many contractors, no accountability</h3>
+        <p>One firm designs, another installs, a third disappears after handover. When something fails, everyone points elsewhere.</p>
+      </div>
+      <div class="pain reveal">
+        <h3>Systems nobody maintains</h3>
+        <p>Electrical panels, motors, and PV arrays degrade quietly — until an outage stops your home or business cold.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="services" id="services" aria-labelledby="svc-h">
+  <div class="container">
+    <span class="eyebrow">What you get</span>
+    <h2 id="svc-h" class="reveal">One team. Full lifecycle. Lower cost of ownership.</h2>
+    <div class="svc-grid">
+      <div class="svc reveal">
+        <div class="icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="#2A2D30"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1" stroke="#2A2D30" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Solar PV design &amp; installation</h3>
+        <p>Engineered grid-tied and hybrid systems sized to your actual consumption — panels, inverters, structural mounting, and net-metering paperwork handled end to end.</p>
+        <span class="outcome">Outcome: up to 70% off your monthly bill</span>
+      </div>
+      <div class="svc reveal">
+        <div class="icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" fill="#2A2D30"/></svg>
+        </div>
+        <h3>Electrical, mechanical &amp; structural works</h3>
+        <p>Design, supply, and construction of electrical, mechanical, and structural systems for new builds and retrofits — residential to industrial scale.</p>
+        <span class="outcome">Outcome: one contract, one accountable engineer of record</span>
+      </div>
+      <div class="svc reveal">
+        <div class="icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 8.5a5.5 5.5 0 01-7.6 5.07L7 20l-3-3 6.43-6.4A5.5 5.5 0 0115.5 3l-2.6 2.6 2.5 2.5L18 5.5c.6.87 1 1.9 1 3z" fill="#2A2D30"/></svg>
+        </div>
+        <h3>Facility operations &amp; maintenance</h3>
+        <p>Preventive maintenance, repairs, upgrades, and 24/7 technical support under long-term O&amp;M contracts — for systems we built and systems we didn't.</p>
+        <span class="outcome">Outcome: fewer breakdowns, longer equipment life</span>
+      </div>
+      <div class="svc reveal">
+        <div class="icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2" stroke="#2A2D30" stroke-width="2.4" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Energy audit &amp; consultancy</h3>
+        <p>Energy management, auditing, and systems optimization that finds exactly where your facility wastes power — before you spend a peso on hardware.</p>
+        <span class="outcome">Outcome: a savings roadmap backed by real data</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CALCULATOR (secondary CTA zone) ================= -->
+<section class="calc" id="savings" aria-labelledby="calc-h">
+  <div class="container">
+    <span class="eyebrow">Savings calculator</span>
+    <h2 id="calc-h" class="reveal">How much could solar save you?</h2>
+    <p class="reveal" style="margin-top:.8rem;color:var(--slate)">Drag the slider to your average monthly electric bill. Estimates assume a grid-tied system offsetting 70% of consumption at ₱12/kWh.</p>
+    <div class="calc-card reveal">
+      <div>
+        <label for="bill">My average monthly bill</label>
+        <div class="bill-readout" id="billOut">₱10,000</div>
+        <input type="range" id="bill" min="3000" max="150000" step="1000" value="10000" aria-describedby="calcNote">
+        <p class="calc-note" id="calcNote">Estimates only — your free energy audit gives exact numbers based on your roof, load profile, and utility rate.</p>
+      </div>
+      <div class="results" aria-live="polite">
+        <div class="res"><div class="num" id="sysSize">6.4 kWp</div><div class="lbl">Estimated system size</div></div>
+        <div class="res"><div class="num" id="payback">4.7 yrs</div><div class="lbl">Estimated payback</div></div>
+        <div class="res big"><div class="num" id="annual">₱84,000</div><div class="lbl">Estimated savings per year</div></div>
+        <div class="calc-cta">
+          <a class="btn btn-ghost-dark" href="#contact">Turn this estimate into a real quote</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section class="process" id="process" aria-labelledby="proc-h">
+  <div class="container">
+    <span class="eyebrow">How it works</span>
+    <h2 id="proc-h" class="reveal">From audit to switch-on in four steps.</h2>
+    <div class="steps">
+      <div class="step reveal"><h3>Free energy audit</h3><p>We assess your site, consumption, and roof or facility — then show your savings potential in writing.</p></div>
+      <div class="step reveal"><h3>Engineering &amp; proposal</h3><p>Licensed engineers design the system and fix the price, timeline, and projected output in one proposal.</p></div>
+      <div class="step reveal"><h3>Build &amp; commission</h3><p>We supply, install, and commission — permits, utility applications, and safety sign-offs included.</p></div>
+      <div class="step reveal"><h3>Maintain &amp; optimize</h3><p>Ongoing O&amp;M keeps performance at spec and protects your investment for decades.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOCIAL PROOF ================= -->
+<section class="social" aria-labelledby="soc-h">
+  <div class="container">
+    <span class="eyebrow">Client results</span>
+    <h2 id="soc-h" class="reveal">Measured savings, not promises.</h2>
+    <div class="t-grid">
+      <div class="t reveal">
+        <div class="stat">−68% monthly bill</div>
+        <blockquote>"Our warehouse bill dropped from ₱210,000 to ₱67,000 a month after the 85 kWp install. The audit projection was within 4% of actual."</blockquote>
+        <div class="who"><div class="avatar" aria-hidden="true">RD</div><div><b>Ramon Dizon</b><span>Operations Manager, logistics warehouse</span></div></div>
+      </div>
+      <div class="t reveal">
+        <div class="stat">0 breakdowns in 18 months</div>
+        <blockquote>"Their O&amp;M team took over a facility another contractor abandoned. Eighteen months of preventive maintenance, zero unplanned downtime."</blockquote>
+        <div class="who"><div class="avatar" aria-hidden="true">MC</div><div><b>Marites Cruz</b><span>Building Administrator, commercial tower</span></div></div>
+      </div>
+      <div class="t reveal">
+        <div class="stat">4.2-year payback</div>
+        <blockquote>"The 8 kWp home system paid for itself faster than the bank's time deposit would have. Net metering was approved without me lifting a finger."</blockquote>
+        <div class="who"><div class="avatar" aria-hidden="true">JS</div><div><b>Joel Santiago</b><span>Homeowner, residential install</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq" id="faq" aria-labelledby="faq-h">
+  <div class="container">
+    <span class="eyebrow">FAQ</span>
+    <h2 id="faq-h" class="reveal">Questions clients ask before saying yes.</h2>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">How much can solar actually save me?
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="#E89B00" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+        </button>
+        <div class="faq-a"><p>Most properly sized grid-tied systems offset 50–70% of a monthly bill. Your exact number depends on roof space, daytime consumption, and your utility rate — the free audit gives you a precise figure before you spend anything.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">Do you handle permits and net metering?
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="#E89B00" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+        </button>
+        <div class="faq-a"><p>Yes. Electrical permits, distribution utility net-metering applications, and required sign-offs are processed by us as part of every installation.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">What happens after installation?
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="#E89B00" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+        </button>
+        <div class="faq-a"><p>We stay. Honeycomb offers O&amp;M contracts covering preventive maintenance, repairs, upgrades, and performance monitoring — for our installs and for systems built by others.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">Do you only do solar?
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="#E89B00" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+        </button>
+        <div class="faq-a"><p>No. We're a full engineering firm: electrical, mechanical, structural, and electronic systems — design, construction, and maintenance for residential, commercial, and industrial clients.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">How long does an installation take?
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="#E89B00" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+        </button>
+        <div class="faq-a"><p>Residential systems typically install in 2–4 days once permits are approved. Commercial and industrial timelines depend on scope and are fixed in your proposal — no open-ended schedules.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">Is the energy audit really free?
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="#E89B00" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+        </button>
+        <div class="faq-a"><p>Yes. The site assessment and savings estimate are free, no obligation. You only pay if you decide to move forward with a proposal.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section class="final" id="contact" aria-labelledby="cta-h">
+  <div class="container final-grid">
+    <div>
+      <span class="eyebrow">Free energy audit</span>
+      <h2 id="cta-h" class="reveal">Find out exactly what you're overpaying.</h2>
+      <p class="sub reveal">Tell us about your property and we'll schedule a free site assessment — you'll get your savings estimate in writing, no obligation.</p>
+      <ul class="contact-list reveal">
+        <li>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 4h16v16H4z M4 6l8 6 8-6" stroke="#FFB400" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
+          hello@honeycombenergy.ph
+        </li>
+        <li>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 006 6L16 13l5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2z" fill="#FFB400"/></svg>
+          +63 900 000 0000
+        </li>
+        <li>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 1114 0c0 4.9-7 11-7 11z" fill="#FFB400"/><circle cx="12" cy="10" r="2.6" fill="#33363A"/></svg>
+          Metro Manila, Philippines
+        </li>
+      </ul>
+    </div>
+    <div class="form-card reveal">
+      <h3>Get my free energy audit</h3>
+      <div class="field">
+        <label for="f-name">Full name</label>
+        <input id="f-name" type="text" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="f-contact">Email or mobile number</label>
+        <input id="f-contact" type="text" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="f-type">Property type</label>
+        <select id="f-type">
+          <option>Residential</option>
+          <option>Commercial</option>
+          <option>Industrial</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-msg">Average monthly bill / what you need (optional)</label>
+        <textarea id="f-msg" placeholder="e.g. ₱15,000/month, interested in rooftop solar + maintenance"></textarea>
+      </div>
+      <button class="btn btn-primary" id="sendBtn" type="button" style="width:100%">Schedule my free audit</button>
+      <div class="form-msg" id="formMsg">Thanks! Your request is ready — your email app should open with the details pre-filled. If it didn't, email us directly at hello@honeycombenergy.ph.</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top" style="margin-bottom:1rem">
+          <img src="logo-mark.png" alt="" width="36" height="28">
+          <span class="brand-name"><span class="w">HONEYCOMB</span> <span class="y">ENERGY</span></span>
+        </a>
+        <p style="margin-top:1rem;max-width:40ch">Engineering, construction, and maintenance of solar PV, electrical, mechanical, and structural systems — for homes, businesses, and industry.</p>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#savings">Savings calculator</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Free energy audit</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@honeycombenergy.ph">hello@honeycombenergy.ph</a></li>
+          <li><a href="tel:+639000000000">+63 900 000 0000</a></li>
+          <li><a href="#" aria-label="Facebook page">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Honeycomb Energy Corp. All rights reserved.</span>
+      <span><a href="#">Privacy</a> · <a href="#">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ===== Header shrink on scroll ===== */
+const header = document.querySelector('header');
+addEventListener('scroll', () => {
+  header.classList.toggle('scrolled', scrollY > 24);
+}, {passive:true});
+
+/* ===== Mobile nav ===== */
+const burger = document.querySelector('.hamburger');
+const nav = document.getElementById('mainnav');
+burger.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  burger.setAttribute('aria-expanded', open);
+  burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+});
+nav.addEventListener('click', e => {
+  if (e.target.tagName === 'A') {
+    nav.classList.remove('open');
+    burger.setAttribute('aria-expanded','false');
+  }
+});
+
+/* ===== FAQ accordion ===== */
+document.querySelectorAll('.faq-item').forEach(item => {
+  const btn = item.querySelector('.faq-q');
+  const panel = item.querySelector('.faq-a');
+  btn.addEventListener('click', () => {
+    const open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+    panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0';
+  });
+});
+
+/* ===== Scroll reveals ===== */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  });
+}, {threshold:.12});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* ===== Savings calculator =====
+   Assumptions: rate ₱12/kWh · solar offsets 70% of bill ·
+   yield 110 kWh/kWp/month · installed cost ₱55,000/kWp        */
+const bill = document.getElementById('bill');
+const peso = n => '₱' + Math.round(n).toLocaleString('en-PH');
+function calc(){
+  const b = +bill.value;
+  const monthlySave = b * 0.70;
+  const kwhOffset = monthlySave / 12;               // kWh offset per month
+  const kwp = kwhOffset / 110;                      // system size
+  const cost = kwp * 55000;
+  const payback = cost / (monthlySave * 12);
+  document.getElementById('billOut').textContent = peso(b);
+  document.getElementById('sysSize').textContent = kwp.toFixed(1) + ' kWp';
+  document.getElementById('payback').textContent = payback.toFixed(1) + ' yrs';
+  document.getElementById('annual').textContent = peso(monthlySave * 12);
+}
+bill.addEventListener('input', calc);
+calc();
+
+/* ===== Contact form → mailto (static-host friendly) ===== */
+document.getElementById('sendBtn').addEventListener('click', () => {
+  const name = document.getElementById('f-name').value.trim();
+  const contact = document.getElementById('f-contact').value.trim();
+  const type = document.getElementById('f-type').value;
+  const msg = document.getElementById('f-msg').value.trim();
+  if (!name || !contact) {
+    alert('Please enter your name and a way to reach you.');
+    return;
+  }
+  const body = encodeURIComponent(
+    `Name: ${name}\nContact: ${contact}\nProperty type: ${type}\nDetails: ${msg || '—'}`
+  );
+  location.href = `mailto:hello@honeycombenergy.ph?subject=${encodeURIComponent('Free Energy Audit Request — ' + name)}&body=${body}`;
+  document.getElementById('formMsg').classList.add('show');
+});
+</script>
+</body>
+</html>
